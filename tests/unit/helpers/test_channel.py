@@ -14,6 +14,7 @@ def test_resolve_frontend_origins() -> None:
     assert resolve_request_source(origin="dashboard") == ("web", "dashboard")
     assert resolve_request_source(source="https://www.earkart.com/shop") == ("web", "earkart.com")
     assert resolve_request_source(source="earkart.in") == ("web", "earkart.in")
+    assert resolve_request_source(origin="earkart.net") == ("web", "earkart.net")
     assert resolve_request_source() == ("", "")
 
 

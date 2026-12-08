@@ -7,7 +7,7 @@ from app.helpers.conversation_extract import normalize_person_name
 from app.helpers.phone import apply_phone_to_state, digits_only, extract_and_validate_phone
 
 CHANNELS = frozenset({"web", "whatsapp", "meta"})
-WEB_ORIGINS = frozenset({"dashboard", "earkart.com", "earkart.in"})
+WEB_ORIGINS = frozenset({"dashboard", "earkart.net", "earkart.com", "earkart.in"})
 MESSAGING_ORIGINS = frozenset({"whatsapp", "meta"})
 ALL_ORIGINS = WEB_ORIGINS | MESSAGING_ORIGINS
 TRUSTED_PHONE_CHANNELS = MESSAGING_ORIGINS

@@ -45,7 +45,7 @@ class RuntimeSettings(BaseSettings):
     crm_lead_enabled: bool = False
     crm_lead_url: str = ""
     crm_lead_timeout_seconds: float = 15.0
-    # Shared with chatbot-frontend WIDGET_BACKEND_TOKEN for the widget proxy.
+    # Shared with chatbot-frontend CHAT_SERVICE_TOKEN for /chat and the widget proxy.
     chat_service_token: str = ""
 
     # Rate limiting (slowapi; per client IP)
